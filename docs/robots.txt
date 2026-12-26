@@ -1,0 +1,5 @@
+# Canonical: https://bharinosha.github.io/security-audit-skill/
+User-agent: *
+Allow: /
+
+Sitemap: https://bharinosha.github.io/security-audit-skill/sitemap.xml
